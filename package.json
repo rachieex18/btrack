@@ -1,0 +1,13 @@
+{
+  "name": "r-track",
+  "version": "1.0.0",
+  "description": "Rachith's B-Track - 18-Month Learning Tracker",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [],
+  "author": "Rachith",
+  "license": "MIT"
+}
